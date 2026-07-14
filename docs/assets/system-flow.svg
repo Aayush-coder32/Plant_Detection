@@ -1,6 +1,6 @@
 <svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="1280" height="760" rx="28" fill="#FFF8EA"/>
-  <text x="640" y="74" fill="#0F172A" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">PlantVision Pro Request and Training Flow</text>
+  <text x="640" y="74" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Plant Vision Detection System Request and Training Flow</text>
   <rect x="64" y="150" width="230" height="108" rx="24" fill="#D9F1FF" stroke="#93C5FD" stroke-width="2"/>
   <text x="179" y="198" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Frontend</text>
   <text x="179" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">React, Vite, Tailwind</text>

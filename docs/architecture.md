@@ -1,6 +1,6 @@
 # Architecture Overview
 
-PlantVision Pro is organized as a full-stack mono-repo with four main layers:
+Plant Vision Detection System is organized as a full-stack mono-repo with four main layers:
 
 1. `frontend/`
    Vite + React + Tailwind dashboard with authentication, analytics, prediction upload, bilingual settings, voice output, weather widget, and report download.
@@ -57,4 +57,3 @@ PlantVision Pro is organized as a full-stack mono-repo with four main layers:
 - Frontend deploys independently to Vercel.
 - Backend deploys independently to Render.
 - SQLite works locally; Render can use its managed PostgreSQL connection string via `DATABASE_URL`.
-

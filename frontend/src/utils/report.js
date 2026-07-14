@@ -3,7 +3,7 @@ import { jsPDF } from "jspdf";
 export function downloadPredictionReport(prediction, user) {
   const doc = new jsPDF();
   const lines = [
-    "PlantVision Pro - Prediction Report",
+    "Plant Vision Detection System - Prediction Report",
     `Analyst: ${user?.name ?? "Farmer"}`,
     `Crop: ${prediction.crop}`,
     `Disease: ${prediction.disease}`,
@@ -23,6 +23,5 @@ export function downloadPredictionReport(prediction, user) {
 
   doc.setFontSize(12);
   doc.text(lines, 14, 16, { maxWidth: 180 });
-  doc.save(`plantvision-report-${Date.now()}.pdf`);
+  doc.save(`plant-vision-detection-system-report-${Date.now()}.pdf`);
 }
-

@@ -15,7 +15,8 @@
   <rect x="810" y="110" width="220" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.62" stroke="#BFDBFE"/>
   <text x="920" y="132" fill="#334155" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">SECURE ACCESS</text>
   <text x="810" y="244" fill="#0F172A" font-family="Arial, sans-serif" font-size="60" font-weight="700">Welcome back to</text>
-  <text x="810" y="316" fill="#0F172A" font-family="Arial, sans-serif" font-size="60" font-weight="700">PlantVision Pro</text>
+  <text x="810" y="304" fill="#0F172A" font-family="Arial, sans-serif" font-size="42" font-weight="700">Plant Vision Detection</text>
+  <text x="810" y="356" fill="#0F172A" font-family="Arial, sans-serif" font-size="42" font-weight="700">System</text>
   <text x="810" y="404" fill="#475569" font-family="Arial, sans-serif" font-size="24">Sign in to view predictions, analytics, and crop</text>
   <text x="810" y="438" fill="#475569" font-family="Arial, sans-serif" font-size="24">recommendations.</text>
   <rect x="810" y="494" width="504" height="64" rx="24" fill="#FFFFFF" fill-opacity="0.9" stroke="#93C5FD" stroke-width="2"/>

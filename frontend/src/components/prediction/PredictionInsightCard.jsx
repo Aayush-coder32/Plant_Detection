@@ -18,7 +18,7 @@ export default function PredictionInsightCard({ prediction, engineNotice }) {
           <p className="pill">Ready for analysis</p>
           <h3 className="mt-4 text-2xl text-slate-900 dark:text-white">Prediction insights will appear here</h3>
           <p className="mt-3 max-w-md text-sm text-slate-500 dark:text-slate-400">
-            After you upload a leaf image, PlantVision Pro will estimate disease confidence and generate treatment guidance.
+            After you upload a leaf image, Plant Vision Detection System will estimate disease confidence and generate treatment guidance.
           </p>
         </div>
       </Card>

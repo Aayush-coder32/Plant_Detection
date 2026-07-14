@@ -33,7 +33,7 @@ export default function LoginPage() {
 
   return (
     <AuthLayout
-      title="Welcome back to PlantVision Pro"
+      title="Welcome back to Plant Vision Detection System"
       subtitle="Sign in to view predictions, analytics, and crop recommendations."
     >
       <form className="mt-8 space-y-4" onSubmit={handleSubmit}>

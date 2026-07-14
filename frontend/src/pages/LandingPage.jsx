@@ -59,7 +59,7 @@ export default function LandingPage() {
               PV
             </div>
             <div>
-              <h1 className="text-xl text-slate-900 dark:text-white">PlantVision Pro</h1>
+              <h1 className="text-xl text-slate-900 dark:text-white">Plant Vision Detection System</h1>
               <p className="text-sm text-slate-600 dark:text-slate-400">AI crop diagnostics platform</p>
             </div>
           </div>
@@ -230,7 +230,7 @@ export default function LandingPage() {
           <div>
             <h3 className="text-3xl text-slate-900 dark:text-white">Ship agritech software that feels production-ready.</h3>
             <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-              PlantVision Pro brings together deep learning, farm guidance, analytics, and a polished user experience.
+              Plant Vision Detection System brings together deep learning, farm guidance, analytics, and a polished user experience.
             </p>
           </div>
           <Link to="/register" className="btn-primary">

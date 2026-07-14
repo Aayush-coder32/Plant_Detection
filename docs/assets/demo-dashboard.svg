@@ -4,7 +4,7 @@
   <rect x="48" y="34" width="1344" height="92" rx="28" fill="#0B0B0D" fill-opacity="0.86" stroke="#111827"/>
   <rect x="78" y="58" width="54" height="44" rx="16" fill="#0284C7"/>
   <text x="105" y="86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">PV</text>
-  <text x="148" y="80" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">PlantVision Pro</text>
+  <text x="148" y="80" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Plant Vision Detection System</text>
   <text x="148" y="104" fill="#94A3B8" font-family="Arial, sans-serif" font-size="14">AI Crop Diagnostics</text>
   <rect x="472" y="52" width="136" height="54" rx="20" fill="#0284C7"/>
   <text x="540" y="86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Dashboard</text>

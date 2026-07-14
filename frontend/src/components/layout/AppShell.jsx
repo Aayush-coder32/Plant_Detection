@@ -18,7 +18,7 @@ const APP_BACKGROUND_IMAGE =
 export default function AppShell() {
   const location = useLocation();
   const { setTheme } = useApp();
-  const title = pageTitles[location.pathname] || "PlantVision Pro";
+  const title = pageTitles[location.pathname] || "Plant Vision Detection System";
 
   useEffect(() => {
     setTheme("light");

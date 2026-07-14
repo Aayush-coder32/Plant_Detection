@@ -1,6 +1,6 @@
-# PlantVision Pro
+# Plant Vision Detection System
 
-PlantVision Pro is a full-stack plant disease detection platform built with React, Flask, SQLite, and an EfficientNetB0-based training pipeline. It combines image-based crop diagnosis, actionable agronomy guidance, analytics, history tracking, voice output, and downloadable reports in a polished SaaS-style interface.
+Plant Vision Detection System is a full-stack plant disease detection platform built with React, Flask, SQLite, and an EfficientNetB0-based training pipeline. It combines image-based crop diagnosis, actionable agronomy guidance, analytics, history tracking, voice output, and downloadable reports in a polished SaaS-style interface.
 
 ## Demo Preview
 
