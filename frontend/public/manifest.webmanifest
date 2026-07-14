@@ -1,0 +1,10 @@
+{
+  "name": "PlantVision Pro",
+  "short_name": "PlantVision",
+  "description": "AI-powered plant disease detection for growers and agritech teams.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081217",
+  "theme_color": "#0f172a"
+}
+

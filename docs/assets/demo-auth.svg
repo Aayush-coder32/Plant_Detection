@@ -1,0 +1,40 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <rect x="0" y="0" width="1440" height="900" fill="url(#glow)" fill-opacity="0.58"/>
+  <rect x="86" y="58" width="620" height="768" rx="40" fill="#FFF2B8" fill-opacity="0.82" stroke="#FCD34D"/>
+  <rect x="754" y="58" width="596" height="768" rx="40" fill="#FFF8EA" fill-opacity="0.78" stroke="#F2D48B"/>
+  <rect x="140" y="110" width="250" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.6" stroke="#F59E0B"/>
+  <text x="265" y="132" fill="#0F172A" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">AI CROP DIAGNOSTICS</text>
+  <text x="140" y="236" fill="#0F172A" font-family="Arial, sans-serif" font-size="72" font-weight="700">Faster field</text>
+  <text x="140" y="314" fill="#0F172A" font-family="Arial, sans-serif" font-size="72" font-weight="700">decisions with</text>
+  <text x="140" y="392" fill="#0F172A" font-family="Arial, sans-serif" font-size="72" font-weight="700">prediction,</text>
+  <text x="140" y="470" fill="#0F172A" font-family="Arial, sans-serif" font-size="72" font-weight="700">analytics, and</text>
+  <text x="140" y="548" fill="#0F172A" font-family="Arial, sans-serif" font-size="72" font-weight="700">reporting.</text>
+  <text x="140" y="682" fill="#334155" font-family="Arial, sans-serif" font-size="28">Built for grower operations, agritech teams, and</text>
+  <text x="140" y="720" fill="#334155" font-family="Arial, sans-serif" font-size="28">deployable ML dashboards from day one.</text>
+  <rect x="810" y="110" width="220" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.62" stroke="#BFDBFE"/>
+  <text x="920" y="132" fill="#334155" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">SECURE ACCESS</text>
+  <text x="810" y="244" fill="#0F172A" font-family="Arial, sans-serif" font-size="60" font-weight="700">Welcome back to</text>
+  <text x="810" y="316" fill="#0F172A" font-family="Arial, sans-serif" font-size="60" font-weight="700">PlantVision Pro</text>
+  <text x="810" y="404" fill="#475569" font-family="Arial, sans-serif" font-size="24">Sign in to view predictions, analytics, and crop</text>
+  <text x="810" y="438" fill="#475569" font-family="Arial, sans-serif" font-size="24">recommendations.</text>
+  <rect x="810" y="494" width="504" height="64" rx="24" fill="#FFFFFF" fill-opacity="0.9" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="810" y="588" width="504" height="64" rx="24" fill="#FFFFFF" fill-opacity="0.84" stroke="#FCD34D"/>
+  <text x="834" y="533" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20">Email address</text>
+  <text x="834" y="627" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20">Password</text>
+  <rect x="810" y="684" width="504" height="68" rx="24" fill="#0284C7"/>
+  <text x="1062" y="726" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Sign in</text>
+  <text x="810" y="806" fill="#64748B" font-family="Arial, sans-serif" font-size="18">New here?</text>
+  <text x="898" y="806" fill="#4D6B4E" font-family="Arial, sans-serif" font-size="18" font-weight="700">Create an account</text>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDE9FE"/>
+      <stop offset="0.36" stop-color="#F9F3DB"/>
+      <stop offset="1" stop-color="#FDE9C6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1130 730) rotate(140.194) scale(686.87 898.538)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

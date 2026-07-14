@@ -1,0 +1,382 @@
+{
+  "Apple___Apple_scab": {
+    "display_name": "Apple Scab",
+    "crop": "Apple",
+    "description": "Apple scab is a fungal disease that creates olive-green to dark brown lesions on leaves and fruit, reducing vigor and market quality.",
+    "treatment": "Prune infected canopy growth, remove fallen debris, and apply a protective fungicide program based on local extension guidance.",
+    "prevention": "Keep trees well-ventilated, avoid prolonged leaf wetness, and sanitize orchard litter before the next growth cycle.",
+    "fertilizer": "Use a balanced orchard fertilizer with moderate nitrogen and strong potassium support to avoid overly dense, disease-prone growth.",
+    "similar_diseases": ["Black Rot", "Cedar Apple Rust"],
+    "healthy": false
+  },
+  "Apple___Black_rot": {
+    "display_name": "Apple Black Rot",
+    "crop": "Apple",
+    "description": "Black rot causes concentric brown lesions on leaves and fruit and can progress into cankers on woody tissue.",
+    "treatment": "Remove mummified fruit and cankered twigs, then protect new growth with a targeted fungicide schedule.",
+    "prevention": "Prune for airflow, clean infected fruit from the orchard floor, and avoid leaving diseased tissue through winter.",
+    "fertilizer": "Support recovery with compost plus potassium-rich feeding while keeping nitrogen rates moderate.",
+    "similar_diseases": ["Apple Scab", "Cedar Apple Rust"],
+    "healthy": false
+  },
+  "Apple___Cedar_apple_rust": {
+    "display_name": "Cedar Apple Rust",
+    "crop": "Apple",
+    "description": "Cedar apple rust forms bright orange lesions on apple leaves after spores move from nearby juniper or cedar hosts.",
+    "treatment": "Use resistant varieties where possible and apply fungicide protection during high-risk spring infection windows.",
+    "prevention": "Remove alternate hosts nearby when practical and monitor weather conditions that favor rust spore movement.",
+    "fertilizer": "Maintain even nutrition with balanced NPK and adequate micronutrients to keep foliage resilient.",
+    "similar_diseases": ["Apple Scab", "Apple Black Rot"],
+    "healthy": false
+  },
+  "Apple___healthy": {
+    "display_name": "Healthy Apple Leaf",
+    "crop": "Apple",
+    "description": "The foliage shows consistent color and tissue integrity without visible stress, lesions, or pathogen signatures.",
+    "treatment": "No curative action is required. Continue routine scouting and maintain orchard hygiene.",
+    "prevention": "Keep irrigation, pruning, and sanitation practices consistent to preserve plant health through the season.",
+    "fertilizer": "Continue the planned orchard nutrition schedule with balanced feeding and seasonal organic matter support.",
+    "similar_diseases": ["Apple Scab", "Cedar Apple Rust"],
+    "healthy": true
+  },
+  "Blueberry___healthy": {
+    "display_name": "Healthy Blueberry Leaf",
+    "crop": "Blueberry",
+    "description": "The blueberry leaf appears vigorous with uniform green color and no visible disease symptoms.",
+    "treatment": "No treatment is needed beyond standard blueberry care and regular crop monitoring.",
+    "prevention": "Preserve airflow, maintain acidic soil conditions, and avoid overwatering to reduce stress-related issues.",
+    "fertilizer": "Use an acid-loving crop fertilizer with ammonium-based nitrogen and organic mulch support.",
+    "similar_diseases": ["Leaf Spot", "Nutrient Chlorosis"],
+    "healthy": true
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "display_name": "Cherry Powdery Mildew",
+    "crop": "Cherry",
+    "description": "Powdery mildew coats cherry leaves with a white dusty growth and can distort young foliage and shoots.",
+    "treatment": "Remove heavily affected tissue and apply sulfur or locally recommended systemic fungicides early in disease development.",
+    "prevention": "Improve canopy airflow, avoid excessive nitrogen flushes, and scout young growth during warm humid periods.",
+    "fertilizer": "Favor balanced feeding with enough calcium and potassium while limiting lush nitrogen-driven growth.",
+    "similar_diseases": ["Leaf Spot", "Healthy Cherry Leaf"],
+    "healthy": false
+  },
+  "Cherry_(including_sour)___healthy": {
+    "display_name": "Healthy Cherry Leaf",
+    "crop": "Cherry",
+    "description": "The cherry leaf shows normal color, structure, and vigor with no signs of mildew, scorching, or lesions.",
+    "treatment": "No treatment is required; maintain the regular orchard management routine.",
+    "prevention": "Continue pruning, moisture management, and scouting to keep conditions unfavorable for disease pressure.",
+    "fertilizer": "Use a balanced fruit-tree nutrition plan with adequate micronutrients and post-harvest soil conditioning.",
+    "similar_diseases": ["Cherry Powdery Mildew", "Leaf Spot"],
+    "healthy": true
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "display_name": "Corn Gray Leaf Spot",
+    "crop": "Corn",
+    "description": "Gray leaf spot creates elongated gray-tan lesions between veins and can significantly reduce photosynthetic area.",
+    "treatment": "Use a fungicide when economic thresholds justify it and rotate residues to limit inoculum carryover.",
+    "prevention": "Rotate out of corn, select tolerant hybrids, and reduce continuous residue exposure in humid fields.",
+    "fertilizer": "Maintain nitrogen, zinc, and potassium sufficiency to support strong canopy development under field stress.",
+    "similar_diseases": ["Corn Northern Leaf Blight", "Corn Common Rust"],
+    "healthy": false
+  },
+  "Corn_(maize)___Common_rust_": {
+    "display_name": "Corn Common Rust",
+    "crop": "Corn",
+    "description": "Common rust causes cinnamon-brown pustules on leaves that rupture and release spores under moist conditions.",
+    "treatment": "Plant resistant hybrids first, then use fungicides if rust pressure rises during vulnerable crop stages.",
+    "prevention": "Scout early, reduce volunteer corn, and select hybrids suited for regional rust pressure.",
+    "fertilizer": "Support steady growth with nitrogen and potassium while keeping the crop free from major nutrient stress.",
+    "similar_diseases": ["Corn Gray Leaf Spot", "Corn Northern Leaf Blight"],
+    "healthy": false
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "display_name": "Corn Northern Leaf Blight",
+    "crop": "Corn",
+    "description": "Northern leaf blight produces long cigar-shaped lesions that expand quickly during cool wet conditions.",
+    "treatment": "Apply timely fungicide when pressure is high and remove high-inoculum residues through crop rotation planning.",
+    "prevention": "Choose resistant hybrids and avoid dense residue buildup from continuous corn production.",
+    "fertilizer": "Keep nitrogen and potassium levels optimized to sustain canopy strength and grain fill.",
+    "similar_diseases": ["Corn Gray Leaf Spot", "Corn Common Rust"],
+    "healthy": false
+  },
+  "Corn_(maize)___healthy": {
+    "display_name": "Healthy Corn Leaf",
+    "crop": "Corn",
+    "description": "The corn plant shows clean, upright foliage with no visible lesions, pustules, or blighting.",
+    "treatment": "No corrective treatment is needed. Maintain field scouting and timely agronomic management.",
+    "prevention": "Continue hybrid-specific nutrition, weed control, and residue management for sustained plant vigor.",
+    "fertilizer": "Follow the planned field fertility program with adequate nitrogen, phosphorus, potassium, and zinc.",
+    "similar_diseases": ["Corn Gray Leaf Spot", "Corn Northern Leaf Blight"],
+    "healthy": true
+  },
+  "Grape___Black_rot": {
+    "display_name": "Grape Black Rot",
+    "crop": "Grape",
+    "description": "Black rot begins as tan spots with dark margins and can destroy berries if left unmanaged in warm wet weather.",
+    "treatment": "Prune infected tissue, remove mummified fruit, and use an integrated fungicide schedule around susceptible growth stages.",
+    "prevention": "Keep vines open, improve spray penetration, and remove overwintering inoculum from the vineyard.",
+    "fertilizer": "Use balanced vine nutrition with enough potassium and magnesium while avoiding excessive nitrogen vigor.",
+    "similar_diseases": ["Grape Esca", "Grape Leaf Blight"],
+    "healthy": false
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "display_name": "Grape Esca (Black Measles)",
+    "crop": "Grape",
+    "description": "Esca can cause tiger-stripe leaf patterns, vine decline, and berry spotting associated with trunk disease complexes.",
+    "treatment": "Remove severely infected wood, sanitize pruning tools, and reduce stress with strong irrigation and canopy management.",
+    "prevention": "Protect pruning wounds, avoid unnecessary trunk injury, and maintain balanced vine vigor over time.",
+    "fertilizer": "Use organic matter and balanced potassium-calcium support to reduce stress and support woody tissue health.",
+    "similar_diseases": ["Grape Black Rot", "Grape Leaf Blight"],
+    "healthy": false
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "display_name": "Grape Leaf Blight",
+    "crop": "Grape",
+    "description": "Leaf blight produces angular brown lesions and can weaken foliage if wet conditions persist.",
+    "treatment": "Remove infected leaves where practical and apply labeled fungicides with good canopy coverage.",
+    "prevention": "Improve airflow, manage irrigation carefully, and avoid long periods of leaf wetness in dense vines.",
+    "fertilizer": "Favor a balanced vine fertilizer with strong potassium support and moderate nitrogen levels.",
+    "similar_diseases": ["Grape Black Rot", "Grape Esca"],
+    "healthy": false
+  },
+  "Grape___healthy": {
+    "display_name": "Healthy Grape Leaf",
+    "crop": "Grape",
+    "description": "The grape leaf appears uniform, turgid, and free from lesions, striping, or necrotic spotting.",
+    "treatment": "No treatment is needed beyond routine canopy and vineyard maintenance.",
+    "prevention": "Maintain pruning, sanitation, and targeted irrigation to keep disease pressure low.",
+    "fertilizer": "Continue balanced vine nutrition with compost, potassium, and micronutrient monitoring.",
+    "similar_diseases": ["Grape Black Rot", "Grape Leaf Blight"],
+    "healthy": true
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "display_name": "Citrus Greening (HLB)",
+    "crop": "Orange",
+    "description": "Citrus greening causes blotchy mottling, uneven fruit development, and long-term decline driven by a bacterial pathogen spread by psyllids.",
+    "treatment": "There is no reliable cure; remove severely affected trees, control psyllid vectors, and support remaining trees intensively.",
+    "prevention": "Use clean nursery stock, scout for psyllids, and act early with integrated vector management.",
+    "fertilizer": "Apply split citrus nutrition with micronutrients, especially zinc, manganese, and magnesium, to support stressed trees.",
+    "similar_diseases": ["Nutrient Deficiency", "Healthy Citrus Leaf"],
+    "healthy": false
+  },
+  "Peach___Bacterial_spot": {
+    "display_name": "Peach Bacterial Spot",
+    "crop": "Peach",
+    "description": "Bacterial spot creates dark angular lesions on leaves and can also mark fruit under warm rainy conditions.",
+    "treatment": "Prune for airflow, remove badly affected tissue, and follow copper or antibiotic guidance from local extension recommendations.",
+    "prevention": "Avoid overhead irrigation, reduce leaf wetness, and choose tolerant cultivars where available.",
+    "fertilizer": "Use moderate nitrogen with steady potassium and calcium to support firmer, less stress-prone growth.",
+    "similar_diseases": ["Leaf Curl", "Healthy Peach Leaf"],
+    "healthy": false
+  },
+  "Peach___healthy": {
+    "display_name": "Healthy Peach Leaf",
+    "crop": "Peach",
+    "description": "The peach leaf looks structurally sound with even coloration and no visible bacterial spotting or distortion.",
+    "treatment": "No treatment is currently necessary. Continue normal orchard monitoring.",
+    "prevention": "Maintain sanitation, prune to improve airflow, and keep water management consistent.",
+    "fertilizer": "Continue balanced fruit-tree feeding with adequate calcium, boron, and post-harvest compost inputs.",
+    "similar_diseases": ["Peach Bacterial Spot", "Leaf Curl"],
+    "healthy": true
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "display_name": "Bell Pepper Bacterial Spot",
+    "crop": "Bell Pepper",
+    "description": "Bacterial spot leads to small water-soaked lesions that darken on pepper leaves and can reduce fruit quality.",
+    "treatment": "Remove infected debris, avoid handling wet plants, and use copper-based bactericide programs when recommended.",
+    "prevention": "Use clean seedling stock, rotate fields, and avoid overhead irrigation that splashes bacteria between plants.",
+    "fertilizer": "Use balanced vegetable nutrition with calcium and potassium support for sturdy leaf and fruit development.",
+    "similar_diseases": ["Tomato Bacterial Spot", "Healthy Bell Pepper Leaf"],
+    "healthy": false
+  },
+  "Pepper,_bell___healthy": {
+    "display_name": "Healthy Bell Pepper Leaf",
+    "crop": "Bell Pepper",
+    "description": "The bell pepper foliage appears glossy, intact, and free from spotting, curling, or chlorotic stress.",
+    "treatment": "No treatment is required beyond routine crop care and observation.",
+    "prevention": "Continue clean irrigation, good spacing, mulching, and disciplined field sanitation.",
+    "fertilizer": "Follow a potassium-forward pepper nutrition plan with calcium and magnesium support during fruiting.",
+    "similar_diseases": ["Bell Pepper Bacterial Spot", "Tomato Bacterial Spot"],
+    "healthy": true
+  },
+  "Potato___Early_blight": {
+    "display_name": "Potato Early Blight",
+    "crop": "Potato",
+    "description": "Early blight causes brown concentric lesions on older potato leaves and can weaken the crop progressively.",
+    "treatment": "Remove heavily infected foliage and apply protective fungicides while improving airflow around the canopy.",
+    "prevention": "Rotate crops, reduce overhead irrigation, and avoid leaving infected residues after harvest.",
+    "fertilizer": "Support crop recovery with balanced nutrition and strong potassium levels to limit stress response.",
+    "similar_diseases": ["Potato Late Blight", "Tomato Early Blight"],
+    "healthy": false
+  },
+  "Potato___Late_blight": {
+    "display_name": "Potato Late Blight",
+    "crop": "Potato",
+    "description": "Late blight spreads rapidly in cool wet weather, producing dark greasy lesions and severe tissue collapse.",
+    "treatment": "Act quickly with locally recommended fungicides, remove highly infected tissue, and avoid moving spores between plots.",
+    "prevention": "Use certified seed, destroy volunteers, and monitor weather-driven blight risk during susceptible periods.",
+    "fertilizer": "Maintain balanced potato fertility with adequate potassium and calcium while avoiding excessive foliage growth.",
+    "similar_diseases": ["Potato Early Blight", "Tomato Late Blight"],
+    "healthy": false
+  },
+  "Potato___healthy": {
+    "display_name": "Healthy Potato Leaf",
+    "crop": "Potato",
+    "description": "The potato plant shows healthy color and structure without blight lesions, yellowing, or tissue collapse.",
+    "treatment": "No disease-specific treatment is needed at this time.",
+    "prevention": "Continue crop rotation, irrigation hygiene, and regular scouting for sudden blight pressure.",
+    "fertilizer": "Stay on the standard potato nutrient schedule with sufficient potassium, sulfur, and calcium.",
+    "similar_diseases": ["Potato Early Blight", "Potato Late Blight"],
+    "healthy": true
+  },
+  "Raspberry___healthy": {
+    "display_name": "Healthy Raspberry Leaf",
+    "crop": "Raspberry",
+    "description": "The raspberry foliage looks vigorous with even green color and no visible spotting or cane-related stress signals.",
+    "treatment": "No treatment is needed. Keep the planting monitored and well maintained.",
+    "prevention": "Preserve airflow, remove weak canes, and manage irrigation carefully to reduce fungal pressure.",
+    "fertilizer": "Use a berry-focused fertility plan with compost, moderate nitrogen, and strong potassium support.",
+    "similar_diseases": ["Leaf Spot", "Rust"],
+    "healthy": true
+  },
+  "Soybean___healthy": {
+    "display_name": "Healthy Soybean Leaf",
+    "crop": "Soybean",
+    "description": "The soybean canopy appears healthy and uniform with no visual evidence of lesions, rusting, or chlorosis.",
+    "treatment": "No corrective disease treatment is required at present.",
+    "prevention": "Keep scouting through key growth stages and maintain weed and moisture management discipline.",
+    "fertilizer": "Support nodulation and vegetative balance with phosphorus, potassium, sulfur, and inoculant best practices.",
+    "similar_diseases": ["Rust", "Frogeye Leaf Spot"],
+    "healthy": true
+  },
+  "Squash___Powdery_mildew": {
+    "display_name": "Squash Powdery Mildew",
+    "crop": "Squash",
+    "description": "Powdery mildew covers squash leaves with white fungal growth that reduces vigor and fruit productivity.",
+    "treatment": "Remove the worst-affected leaves and apply an appropriate mildew control program before the canopy closes heavily.",
+    "prevention": "Space plants well, water near the root zone, and avoid dense humid foliage that favors mildew spread.",
+    "fertilizer": "Maintain balanced feeding with enough potassium and calcium while limiting excess nitrogen.",
+    "similar_diseases": ["Downy Mildew", "Healthy Squash Leaf"],
+    "healthy": false
+  },
+  "Strawberry___Leaf_scorch": {
+    "display_name": "Strawberry Leaf Scorch",
+    "crop": "Strawberry",
+    "description": "Leaf scorch produces small dark spots that can merge into scorched-looking margins and reduce leaf function.",
+    "treatment": "Remove heavily infected leaves, improve airflow, and follow a labeled fungicide plan when disease pressure persists.",
+    "prevention": "Avoid dense wet foliage, renew beds when needed, and keep old infected material out of the planting.",
+    "fertilizer": "Use balanced strawberry nutrition with adequate potassium and calcium for sturdy foliage and fruit quality.",
+    "similar_diseases": ["Leaf Spot", "Healthy Strawberry Leaf"],
+    "healthy": false
+  },
+  "Strawberry___healthy": {
+    "display_name": "Healthy Strawberry Leaf",
+    "crop": "Strawberry",
+    "description": "The strawberry leaf appears fresh and uniform with clean margins and no scorching or spotting.",
+    "treatment": "No treatment is needed beyond standard cultural care and routine monitoring.",
+    "prevention": "Keep mulch clean, water consistently, and maintain airflow across the bed to reduce disease pressure.",
+    "fertilizer": "Continue a balanced berry fertility program with compost and potassium support through the fruiting cycle.",
+    "similar_diseases": ["Strawberry Leaf Scorch", "Leaf Spot"],
+    "healthy": true
+  },
+  "Tomato___Bacterial_spot": {
+    "display_name": "Tomato Bacterial Spot",
+    "crop": "Tomato",
+    "description": "Bacterial spot creates small dark lesions on tomato leaves and can spread quickly in warm wet conditions.",
+    "treatment": "Remove severely affected leaves, avoid working in wet plants, and use copper-based sprays if locally recommended.",
+    "prevention": "Start with clean seedlings, improve spacing, and avoid overhead irrigation that splashes bacteria.",
+    "fertilizer": "Support tomato resilience with calcium, potassium, and balanced vegetative feeding.",
+    "similar_diseases": ["Bell Pepper Bacterial Spot", "Tomato Septoria Leaf Spot"],
+    "healthy": false
+  },
+  "Tomato___Early_blight": {
+    "display_name": "Tomato Early Blight",
+    "crop": "Tomato",
+    "description": "Early blight appears as concentric brown lesions on older tomato leaves and can move upward through the canopy.",
+    "treatment": "Prune infected foliage, mulch the soil surface, and apply a protective fungicide schedule if pressure persists.",
+    "prevention": "Rotate tomatoes, keep leaves dry, and remove crop debris at the end of the season.",
+    "fertilizer": "Use tomato fertilizer with steady potassium and calcium while avoiding overfeeding nitrogen.",
+    "similar_diseases": ["Tomato Late Blight", "Tomato Septoria Leaf Spot"],
+    "healthy": false
+  },
+  "Tomato___Late_blight": {
+    "display_name": "Tomato Late Blight",
+    "crop": "Tomato",
+    "description": "Late blight causes fast-moving dark lesions and can devastate tomato crops during cool humid weather.",
+    "treatment": "Isolate infected plants quickly and apply blight-targeted fungicides immediately if still within manageable spread.",
+    "prevention": "Improve airflow, monitor weather alerts, and remove volunteers or infected residues promptly.",
+    "fertilizer": "Prioritize potassium, calcium, and consistent watering to lower plant stress during disease pressure.",
+    "similar_diseases": ["Tomato Early Blight", "Potato Late Blight"],
+    "healthy": false
+  },
+  "Tomato___Leaf_Mold": {
+    "display_name": "Tomato Leaf Mold",
+    "crop": "Tomato",
+    "description": "Leaf mold creates yellow patches on the upper leaf surface and olive mold growth on the underside in humid environments.",
+    "treatment": "Reduce humidity, remove infected leaves, and use greenhouse or field fungicide support where necessary.",
+    "prevention": "Ventilate protected cultivation, avoid crowding, and keep irrigation from extending overnight humidity.",
+    "fertilizer": "Use balanced tomato nutrition with extra potassium and magnesium to support photosynthetic efficiency.",
+    "similar_diseases": ["Tomato Septoria Leaf Spot", "Tomato Target Spot"],
+    "healthy": false
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "display_name": "Tomato Septoria Leaf Spot",
+    "crop": "Tomato",
+    "description": "Septoria leaf spot forms many small circular lesions with dark borders that begin on lower leaves.",
+    "treatment": "Remove affected foliage early and protect new growth with a suitable fungicide schedule if conditions stay wet.",
+    "prevention": "Use mulch, keep leaves dry, and rotate away from solanaceous crops between seasons.",
+    "fertilizer": "Maintain balanced fertility and adequate calcium to help plants tolerate ongoing leaf loss.",
+    "similar_diseases": ["Tomato Early Blight", "Tomato Leaf Mold"],
+    "healthy": false
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "display_name": "Tomato Two-Spotted Spider Mites",
+    "crop": "Tomato",
+    "description": "Spider mites cause stippling, bronzing, and webbing on tomato leaves, especially during hot dry periods.",
+    "treatment": "Wash foliage carefully, increase humidity where possible, and use a miticide or biological control strategy if needed.",
+    "prevention": "Reduce dust stress, inspect leaf undersides regularly, and avoid broad-spectrum sprays that remove beneficial insects.",
+    "fertilizer": "Maintain moderate nitrogen and strong potassium to avoid stress-driven mite flare-ups.",
+    "similar_diseases": ["Tomato Target Spot", "Tomato Leaf Mold"],
+    "healthy": false
+  },
+  "Tomato___Target_Spot": {
+    "display_name": "Tomato Target Spot",
+    "crop": "Tomato",
+    "description": "Target spot produces circular lesions with concentric patterns and can weaken tomato foliage quickly in humid weather.",
+    "treatment": "Prune affected leaves, improve canopy drying, and follow a fungicide program if disease continues spreading.",
+    "prevention": "Improve spacing, sanitize residues, and avoid prolonged moisture on the canopy.",
+    "fertilizer": "Support overall plant vigor with balanced tomato feed and adequate calcium-potassium availability.",
+    "similar_diseases": ["Tomato Early Blight", "Tomato Leaf Mold"],
+    "healthy": false
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "display_name": "Tomato Yellow Leaf Curl Virus",
+    "crop": "Tomato",
+    "description": "This virus causes leaf curling, yellowing, and stunted growth and is commonly spread by whiteflies.",
+    "treatment": "Remove infected plants early, manage whitefly populations aggressively, and protect surrounding healthy plants.",
+    "prevention": "Use insect-proof nursery practices, reflective mulch, and regular whitefly monitoring in susceptible regions.",
+    "fertilizer": "Keep nutrition steady with balanced tomato feed and micronutrients to support less-stressed plants.",
+    "similar_diseases": ["Tomato Mosaic Virus", "Tomato Leaf Mold"],
+    "healthy": false
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "display_name": "Tomato Mosaic Virus",
+    "crop": "Tomato",
+    "description": "Tomato mosaic virus creates mottled foliage, leaf distortion, and uneven plant development that persists systemically.",
+    "treatment": "Remove infected plants, sanitize hands and tools, and prevent contact transmission during routine handling.",
+    "prevention": "Use certified clean seedling stock, disinfect tools, and avoid tobacco contamination around plants.",
+    "fertilizer": "Maintain a calm balanced feeding program with enough potassium and calcium to limit additional stress.",
+    "similar_diseases": ["Tomato Yellow Leaf Curl Virus", "Tomato Leaf Mold"],
+    "healthy": false
+  },
+  "Tomato___healthy": {
+    "display_name": "Healthy Tomato Leaf",
+    "crop": "Tomato",
+    "description": "The tomato foliage appears vibrant and structurally sound with no visible lesions, curling, or yellowing.",
+    "treatment": "No disease-specific treatment is needed. Continue routine scouting and good cultural care.",
+    "prevention": "Maintain airflow, balanced irrigation, and crop sanitation to keep the canopy healthy.",
+    "fertilizer": "Continue a tomato schedule rich in potassium and calcium with moderate nitrogen to support fruiting.",
+    "similar_diseases": ["Tomato Early Blight", "Tomato Leaf Mold"],
+    "healthy": true
+  }
+}

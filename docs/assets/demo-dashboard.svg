@@ -1,0 +1,51 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="url(#forest)"/>
+  <rect width="1440" height="900" fill="#FFF8EA" fill-opacity="0.28"/>
+  <rect x="48" y="34" width="1344" height="92" rx="28" fill="#0B0B0D" fill-opacity="0.86" stroke="#111827"/>
+  <rect x="78" y="58" width="54" height="44" rx="16" fill="#0284C7"/>
+  <text x="105" y="86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">PV</text>
+  <text x="148" y="80" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">PlantVision Pro</text>
+  <text x="148" y="104" fill="#94A3B8" font-family="Arial, sans-serif" font-size="14">AI Crop Diagnostics</text>
+  <rect x="472" y="52" width="136" height="54" rx="20" fill="#0284C7"/>
+  <text x="540" y="86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Dashboard</text>
+  <text x="652" y="86" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">History</text>
+  <text x="752" y="86" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">Analytics</text>
+  <text x="874" y="86" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">Assistant</text>
+  <text x="1008" y="86" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">Settings</text>
+  <rect x="1186" y="52" width="154" height="54" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#334155"/>
+  <text x="1263" y="86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Logout</text>
+  <rect x="48" y="156" width="1344" height="694" rx="34" fill="#FFF7E8" fill-opacity="0.74" stroke="#F2D48B"/>
+  <rect x="82" y="188" width="1276" height="156" rx="30" fill="#D9F1FF" fill-opacity="0.82" stroke="#BFDBFE"/>
+  <text x="114" y="234" fill="#334155" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">FIELD-READY INTELLIGENCE</text>
+  <text x="114" y="294" fill="#0F172A" font-family="Arial, sans-serif" font-size="56" font-weight="700">Dashboard</text>
+  <text x="114" y="334" fill="#475569" font-family="Arial, sans-serif" font-size="24">Monitor plant health, explain disease patterns, and act earlier with AI-assisted recommendations.</text>
+  <rect x="1180" y="226" width="64" height="64" rx="24" fill="#FFFFFF" fill-opacity="0.72" stroke="#BFDBFE"/>
+  <rect x="1262" y="214" width="78" height="88" rx="24" fill="#FFFFFF" fill-opacity="0.72" stroke="#BFDBFE"/>
+  <text x="1278" y="238" fill="#64748B" font-family="Arial, sans-serif" font-size="12" letter-spacing="3">SIGNED IN</text>
+  <text x="1278" y="274" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="700">Ayush</text>
+  <text x="82" y="420" fill="#0F172A" font-family="Arial, sans-serif" font-size="52" font-weight="700">Crop intelligence workspace</text>
+  <text x="82" y="468" fill="#475569" font-family="Arial, sans-serif" font-size="24">Upload a leaf image to identify disease, review guidance, and track farm health trends.</text>
+  <rect x="82" y="520" width="390" height="150" rx="28" fill="#FFFDF6" fill-opacity="0.82" stroke="#F2D48B"/>
+  <rect x="496" y="520" width="390" height="150" rx="28" fill="#FFFDF6" fill-opacity="0.82" stroke="#F2D48B"/>
+  <rect x="910" y="520" width="390" height="150" rx="28" fill="#FFFDF6" fill-opacity="0.82" stroke="#F2D48B"/>
+  <text x="114" y="574" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Total predictions</text>
+  <text x="114" y="636" fill="#0F172A" font-family="Arial, sans-serif" font-size="46" font-weight="700">1,284</text>
+  <text x="528" y="574" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Healthy plants</text>
+  <text x="528" y="636" fill="#0F172A" font-family="Arial, sans-serif" font-size="46" font-weight="700">796</text>
+  <text x="942" y="574" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Avg confidence</text>
+  <text x="942" y="636" fill="#0F172A" font-family="Arial, sans-serif" font-size="46" font-weight="700">96.4%</text>
+  <rect x="82" y="698" width="608" height="118" rx="28" fill="#FFFDF6" fill-opacity="0.82" stroke="#F2D48B"/>
+  <rect x="714" y="698" width="586" height="118" rx="28" fill="#FFFDF6" fill-opacity="0.82" stroke="#F2D48B"/>
+  <text x="114" y="748" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="700">Prediction module</text>
+  <text x="114" y="790" fill="#475569" font-family="Arial, sans-serif" font-size="22">Upload a crop image, review disease confidence, and export reports.</text>
+  <text x="746" y="748" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="700">Recent diagnosis log</text>
+  <text x="746" y="790" fill="#475569" font-family="Arial, sans-serif" font-size="22">Latest records, top alerts, and weather snapshot in one place.</text>
+  <defs>
+    <linearGradient id="forest" x1="100" y1="0" x2="1320" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9F99D"/>
+      <stop offset="0.25" stop-color="#A3E635"/>
+      <stop offset="0.65" stop-color="#4D7C0F"/>
+      <stop offset="1" stop-color="#365314"/>
+    </linearGradient>
+  </defs>
+</svg>

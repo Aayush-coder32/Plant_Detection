@@ -1,0 +1,83 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Codex and local agent state
+.agents/
+.codex/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+pip-wheel-metadata/
+*.egg-info/
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+backend/.venv/
+training/.venv/
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+training/.env
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node / frontend build artifacts
+node_modules/
+.npm/
+.pnpm-store/
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+dist/
+build/
+coverage/
+
+# Backend runtime data
+*.sqlite3
+*.db
+backend/app.db
+backend/uploads/
+backend/instance/
+
+# ML / dataset artifacts
+dataset/raw/
+dataset/processed/
+model/model.keras
+model/*.h5
+training/outputs/
+training/checkpoints/
+training/runs/
+
+# Deployment / platform local state
+.vercel/

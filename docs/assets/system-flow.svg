@@ -1,0 +1,52 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" rx="28" fill="#FFF8EA"/>
+  <text x="640" y="74" fill="#0F172A" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">PlantVision Pro Request and Training Flow</text>
+  <rect x="64" y="150" width="230" height="108" rx="24" fill="#D9F1FF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="179" y="198" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Frontend</text>
+  <text x="179" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">React, Vite, Tailwind</text>
+
+  <rect x="364" y="150" width="230" height="108" rx="24" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="2"/>
+  <text x="479" y="198" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Flask API</text>
+  <text x="479" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Auth, history, analytics</text>
+
+  <rect x="664" y="150" width="230" height="108" rx="24" fill="#FEF3C7" stroke="#FCD34D" stroke-width="2"/>
+  <text x="779" y="198" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Inference Service</text>
+  <text x="779" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Predict or fallback score</text>
+
+  <rect x="964" y="150" width="230" height="108" rx="24" fill="#DCFCE7" stroke="#86EFAC" stroke-width="2"/>
+  <text x="1079" y="198" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Persistence</text>
+  <text x="1079" y="232" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">SQLite users and predictions</text>
+
+  <rect x="364" y="362" width="230" height="108" rx="24" fill="#FFF7E8" stroke="#F2D48B" stroke-width="2"/>
+  <text x="479" y="410" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Catalog + Reports</text>
+  <text x="479" y="444" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Guidance, PDF, assistant</text>
+
+  <rect x="664" y="362" width="230" height="108" rx="24" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="2"/>
+  <text x="779" y="410" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Model Artifacts</text>
+  <text x="779" y="444" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">class_names, disease catalog</text>
+
+  <rect x="214" y="574" width="290" height="116" rx="24" fill="#FFFDF6" stroke="#F2D48B" stroke-width="2"/>
+  <text x="359" y="624" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Training Pipeline</text>
+  <text x="359" y="660" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">prepare_dataset.py, train.py, evaluate.py</text>
+
+  <rect x="584" y="574" width="482" height="116" rx="24" fill="#F0FDF4" stroke="#86EFAC" stroke-width="2"/>
+  <text x="825" y="624" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Deployment Targets</text>
+  <text x="825" y="660" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Vercel frontend + Render backend + optional TensorFlow model</text>
+
+  <path d="M294 204H364" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M594 204H664" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M894 204H964" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M479 258V362" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M779 258V362" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M779 470V574" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M479 470V574" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <path d="M504 632H584" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="294" cy="204" r="6" fill="#475569"/>
+  <circle cx="594" cy="204" r="6" fill="#475569"/>
+  <circle cx="894" cy="204" r="6" fill="#475569"/>
+  <circle cx="479" cy="362" r="6" fill="#475569"/>
+  <circle cx="779" cy="362" r="6" fill="#475569"/>
+  <circle cx="479" cy="574" r="6" fill="#475569"/>
+  <circle cx="779" cy="574" r="6" fill="#475569"/>
+  <circle cx="584" cy="632" r="6" fill="#475569"/>
+</svg>
