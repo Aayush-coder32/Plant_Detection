@@ -161,6 +161,8 @@ The repository is set up to avoid committing local-only or heavy generated files
 
 ## Push Checklist
 
+
+
 Before pushing to GitHub, make sure:
 
 1. `backend/.env`, `frontend/.env`, and any secrets are not staged.
@@ -172,3 +174,7 @@ Before pushing to GitHub, make sure:
 ## License
 
 [MIT](LICENSE)
+
+## Collaboration Update
+
+Minor documentation improvements.
