@@ -58,7 +58,7 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 - Pillow
 - Scikit-learn
 
-## Local Setup
+## Local Setup :
 
 ### 1. Backend
 
