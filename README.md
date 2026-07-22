@@ -139,7 +139,7 @@ training/   Dataset prep, training, evaluation, inference scripts
 docs/       Architecture, API, installation, deployment, and README assets
 ```
 
-## Documentation
+## Documentation :
 
 - [Architecture](docs/architecture.md)
 - [API](docs/api.md)
@@ -147,7 +147,7 @@ docs/       Architecture, API, installation, deployment, and README assets
 - [Deployment](docs/deployment.md)
 - [Installation](docs/installation.md)
 
-## Repository Hygiene
+## Repository Hygiene :
 
 The repository is set up to avoid committing local-only or heavy generated files. The `.gitignore` excludes:
 
@@ -159,7 +159,7 @@ The repository is set up to avoid committing local-only or heavy generated files
 - large model artifacts like `model/model.keras`
 - local Codex and editor state
 
-## Push Checklist
+## Push Checklist :
 
 
 
