@@ -4,19 +4,19 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 
 ## Demo Preview :
 
-### Landing Experience
+### Landing Experience :
 ![Landing page demo](docs/assets/demo-landing.svg)
 
-### Authentication Flow
+### Authentication Flow :
 ![Authentication demo](docs/assets/demo-auth.svg)
 
-### Dashboard Workspace
+### Dashboard Workspace :
 ![Dashboard demo](docs/assets/demo-dashboard.svg)
 
-## System Flow
+## System Flow :
 ![System flowchart](docs/assets/system-flow.svg)
 
-## What The Project Includes
+## What The Project Includes :
 
 - React + Vite frontend with responsive SaaS-style UI
 - Flask backend with JWT authentication and SQLite persistence
@@ -28,9 +28,9 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 - EfficientNetB0 training, evaluation, and inference scripts
 - Deployment-ready structure for Vercel frontend and Render backend
 
-## Tech Stack
+## Tech Stack :
 
-### Frontend
+### Frontend :
 
 - React 18
 - Vite
@@ -41,7 +41,7 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 - Recharts
 - jsPDF
 
-### Backend
+### Backend :
 
 - Python
 - Flask
@@ -50,7 +50,7 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 - Flask-SQLAlchemy
 - SQLite
 
-### Machine Learning
+### Machine Learning :
 
 - TensorFlow / Keras
 - EfficientNetB0
