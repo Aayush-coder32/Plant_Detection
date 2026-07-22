@@ -60,7 +60,7 @@ Plant Vision Detection System is a full-Stack plant disease detection platform b
 
 ## Local Setup :
 
-### 1. Backend
+### 1. Backend :
 
 ```powershell
 cd backend
