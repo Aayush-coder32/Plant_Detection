@@ -171,10 +171,10 @@ Before pushing to GitHub, make sure:
 4. Frontend builds successfully with `npm run build`.
 5. Backend starts successfully with `python app.py`.
 
-## License
+## License :
 
 [MIT](LICENSE)
 
-## Collaboration Update
+## Collaboration Update :
 
 Minor documentation improvements.
