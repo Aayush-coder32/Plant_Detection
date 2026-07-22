@@ -82,7 +82,7 @@ cd backend
 pip install -r requirements-ml.txt
 ```
 
-### 2. Frontend
+### 2. Frontend :
 
 ```powershell
 cd frontend
@@ -91,7 +91,7 @@ Copy-Item .env.example .env
 npm run dev
 ```
 
-### 3. Training Pipeline
+### 3. Training Pipeline :
 
 Requirements:
 - Use Python `3.11` or `3.12` for TensorFlow training.
@@ -105,7 +105,7 @@ python train.py
 python evaluate.py
 ```
 
-## API Surface
+## API Surface :
 
 - `POST /register`
 - `POST /login`
@@ -123,12 +123,12 @@ Local API base URL:
 http://localhost:5000/api
 ```
 
-## Prediction Behavior
+## Prediction Behavior :
 
 - If `model/model.keras` exists, the backend loads the trained classifier.
 - If no trained model is present, the app falls back to a heuristic predictor so the product still works locally end to end.
 
-## Project Structure
+## Project Structure :
 
 ```text
 frontend/   React + Vite + Tailwind application
